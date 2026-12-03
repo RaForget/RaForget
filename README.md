@@ -1,57 +1,55 @@
-<h1 align="center">Hi, I'm Rafael Corrêa Zart 👋</h1>
+<div align="center">
 
-<h3 align="center">Computer Engineer • Full Stack Developer • Software Engineering</h3>
+# Rafael Corrêa Zart
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rafaelczart">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:rafaelcorreazart@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+### Computer Engineer · Full Stack Developer · Software Engineering
 
-## 👨‍💻 About Me
+Building reliable software with a focus on **clean architecture, maintainability, and real-world problem solving**.
 
-I'm a **Computer Engineer** who graduated from **UNOESC** and currently works as a **Systems Analyst / Full Stack Developer at Contassesc**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelczart)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-17324E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaelcorreazart@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-RaForget-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RaForget)
 
-I develop enterprise applications using **Vue 3, Node.js, and MySQL**, contribute to **software architecture decisions**, and work with **automated testing and CI/CD pipelines**. I'm also pursuing a **Postgraduate Specialization in Distributed Software Architecture at PUC Minas**.
+</div>
 
-My professional focus is **Software Engineering, Backend Development, and Full Stack Development**, with a particular interest in building reliable, maintainable, and scalable systems.
+---
 
-- 💼 **Current role:** Systems Analyst / Full Stack Developer — Contassesc
-- 🎓 **Education:** Bachelor's Degree in Computer Engineering — UNOESC
-- 📚 **Postgraduate studies:** Distributed Software Architecture — PUC Minas (in progress)
-- 🌍 **English:** Advanced (C1)
+## 👋 About Me
 
-## 🛠️ Tech Stack
+I'm a **Computer Engineer** who graduated from **UNOESC**, currently working as a **Systems Analyst / Full Stack Developer at Contassesc**.
 
-### Languages
+At work, I develop enterprise applications with **Vue 3, Node.js, and MySQL**, contribute to **software architecture decisions**, and work with **automated testing and CI/CD pipelines**.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+I'm also pursuing a **Postgraduate Specialization in Distributed Software Architecture at PUC Minas**, expanding my knowledge of backend development, distributed systems, and system design.
 
-### Frontend & Backend
+> **Professional focus:** Software Engineering · Full Stack Development · Backend Development · Distributed Systems
 
-![Vue.js](https://img.shields.io/badge/Vue_3-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-405D77?style=for-the-badge)
+## 🧰 Technologies & Tools
 
-### Databases, DevOps & Quality
+**Core development**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue 3](https://img.shields.io/badge/Vue_3-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-I also work with **automated tests, CI/CD, API integrations, and modular software design**. Beyond my main stack, I've explored **React Native, C, and MATLAB**.
+**Engineering & delivery**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-446680?style=flat-square)
+![Automated Testing](https://img.shields.io/badge/Automated_Testing-2E8B77?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-5B6E83?style=flat-square)
+
+<sub>Also explored: React Native · C · MATLAB</sub>
 
 ## 💼 Professional Experience
 
-### Systems Analyst / Full Stack Developer — Contassesc
-
+**Systems Analyst / Full Stack Developer** · **Contassesc**  
 *August 2025 – Present*
 
 - Contribute to **architectural decisions** and implement solutions for enterprise systems.
@@ -60,46 +58,42 @@ I also work with **automated tests, CI/CD, API integrations, and modular softwar
 
 ## 🚀 Featured Projects
 
-These are academic and independent projects developed to apply and explore software engineering concepts.
+Academic and independent projects created to apply software engineering concepts, explore technologies, and solve technical problems.
 
-### 📚 [Biblioteca — Library Lending Application](https://github.com/RaForget/Biblioteca)
-
-A distributed academic application built with **TypeScript and Python**, combining **HTTP communication and Kafka events**. Includes architecture documentation, a **Docker Compose** setup, and **CI/CD workflows**.
-
-**Technologies:** TypeScript · Python · Kafka · Docker
-
-### 🤖 [Autonomous Robot Control & Telemetry — Capstone Project](https://github.com/RaForget/TCC)
-
-An academic web interface for monitoring an autonomous robot's **map, position, and velocities**, selecting waypoints, and sending navigation and control commands through **ROS 2 and rosbridge**.
-
-**Technologies:** Python · Streamlit · ROS 2
-
-### 💳 [Solana Checkout Demo](https://github.com/RaForget/SolanaProject)
-
-An independent web application built with **Vue 3** to connect **Phantom and Solflare** wallets, check balances, and send demonstration transactions on **Solana Devnet**.
-
-**Technologies:** Vue 3 · TypeScript · Vite · Solana Web3.js
+| Project | Overview | Stack |
+|:--|:--|:--|
+| **[📚 Biblioteca](https://github.com/RaForget/Biblioteca)** | Distributed library-lending application using HTTP communication and Kafka events, with architecture documentation, Docker Compose, and CI/CD. | `TypeScript` `Python` `Kafka` `Docker` |
+| **[🤖 Autonomous Robot — TCC](https://github.com/RaForget/TCC)** | Web interface for visualizing a robot's map, position, and telemetry, selecting waypoints, and sending commands through ROS 2 and rosbridge. | `Python` `Streamlit` `ROS 2` |
+| **[💳 Solana Checkout Demo](https://github.com/RaForget/SolanaProject)** | Vue application for connecting Phantom/Solflare wallets, checking balances, and sending demo transactions on Solana Devnet. | `Vue 3` `TypeScript` `Vite` `Solana Web3.js` |
 
 ## 🎓 Education
 
-- **Postgraduate Specialization in Distributed Software Architecture** — PUC Minas *(2026–2027, in progress)*
-- **Bachelor's Degree in Computer Engineering** — UNOESC *(2022–2025)*
+- **Postgraduate Specialization in Distributed Software Architecture** — PUC Minas · *2026–2027, in progress*
+- **Bachelor's Degree in Computer Engineering** — UNOESC · *2022–2025*
 
-## 🧠 Areas I'm Exploring
+**English:** Advanced (C1) · **Recognition:** Honorable Mention — OBMEP
 
-Distributed systems · Software architecture · System design · Backend architecture · Mobile development · Artificial intelligence · LLM technologies
+## 📊 GitHub at a Glance
 
-## 📊 GitHub Stats
+<div align="center">
+  <a href="https://github.com/RaForget?tab=repositories">
+    <img src="./assets/github-overview.svg" alt="GitHub overview with public repository and featured project counts" width="49%" />
+  </a>
+  <a href="https://github.com/RaForget?tab=repositories">
+    <img src="./assets/repository-languages.svg" alt="Distribution of primary languages across public repositories" width="49%" />
+  </a>
+</div>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RaForget&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaForget&layout=compact&hide_border=true" alt="Most used languages" />
-</p>
+<sub>These cards are stored in this repository and refreshed by GitHub Actions. Language counts represent the primary language of each public repository, not code volume or proficiency.</sub>
 
 ---
 
-<p align="center">
-  <strong>Let's connect!</strong><br />
-  <a href="https://www.linkedin.com/in/rafaelczart">LinkedIn</a> ·
-  <a href="mailto:rafaelcorreazart@gmail.com">Email</a>
-</p>
+<div align="center">
+
+### 🤝 Let's Connect
+
+Interested in **Software Engineering, Backend, Full Stack, Distributed Systems, and Software Architecture**.
+
+[LinkedIn](https://www.linkedin.com/in/rafaelczart) · [Email](mailto:rafaelcorreazart@gmail.com) · [Repositories](https://github.com/RaForget?tab=repositories)
+
+</div>
