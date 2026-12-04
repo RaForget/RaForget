@@ -1,25 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 230" role="img" aria-label="Repository languages">
-<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#102638"/><stop offset="100%" stop-color="#18374c"/></linearGradient></defs>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0%" stop-color="#102638"/>
+    <stop offset="100%" stop-color="#18374c"/>
+  </linearGradient>
+</defs>
 <rect x="1" y="1" width="618" height="228" rx="20" fill="url(#bg)" stroke="#2b5267" stroke-width="2"/>
-<circle cx="578" cy="10" r="112" fill="#2bb8a8" opacity=".07"/><circle cx="530" cy="208" r="100" fill="#5a80fa" opacity=".07"/>
+<circle cx="578" cy="10" r="112" fill="#2bb8a8" opacity=".07"/>
+<circle cx="530" cy="208" r="100" fill="#5a80fa" opacity=".07"/>
 <text x="30" y="43" fill="#f3f8fc" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Repository languages</text>
 <text x="30" y="68" fill="#aac1d1" font-family="Arial, Helvetica, sans-serif" font-size="12">Primary language of each public repository</text>
 <path d="M30 81 H590" stroke="#36566c" stroke-width="1"/>
 <text x="30" y="111" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e1edf5">Lex</text>
 <rect x="170" y="100" rx="5" width="355" height="11" fill="#315165"/>
-<rect x="170" y="100" rx="5" width="142" height="11" fill="#C39DF3"/>
+<rect x="170" y="100" rx="5" width="118" height="11" fill="#C39DF3"/>
 <text x="568" y="111" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#d6e4ec">2</text>
-<text x="30" y="140" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e1edf5">Vue</text>
+<text x="30" y="140" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e1edf5">Python</text>
 <rect x="170" y="129" rx="5" width="355" height="11" fill="#315165"/>
-<rect x="170" y="129" rx="5" width="71" height="11" fill="#5bd9a7"/>
-<text x="568" y="140" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#d6e4ec">1</text>
+<rect x="170" y="129" rx="5" width="118" height="11" fill="#ffd16e"/>
+<text x="568" y="140" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#d6e4ec">2</text>
 <text x="30" y="169" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e1edf5">TypeScript</text>
 <rect x="170" y="158" rx="5" width="355" height="11" fill="#315165"/>
-<rect x="170" y="158" rx="5" width="71" height="11" fill="#65a5ff"/>
+<rect x="170" y="158" rx="5" width="59" height="11" fill="#65a5ff"/>
 <text x="568" y="169" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#d6e4ec">1</text>
-<text x="30" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e1edf5">Python</text>
+<text x="30" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e1edf5">Vue</text>
 <rect x="170" y="187" rx="5" width="355" height="11" fill="#315165"/>
-<rect x="170" y="187" rx="5" width="71" height="11" fill="#ffd16e"/>
+<rect x="170" y="187" rx="5" width="59" height="11" fill="#5bd9a7"/>
 <text x="568" y="198" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#d6e4ec">1</text>
 <text x="30" y="219" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#90afc0">Distribution by repository, not lines of code</text>
 </svg>
